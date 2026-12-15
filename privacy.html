@@ -12,30 +12,35 @@
 <main>
   <header><img src="icon.png" alt=""><a href="./">Deeni Rafiq</a></header>
   <h1>Privacy policy</h1>
-  <p class="muted">Effective 13 December 2026. Applies to the Deeni Rafiq app for Android and iOS (package com.deenirafiq.app).</p>
+  <p class="muted">Effective 15 December 2026 (app version 1.2.9). Applies to the Deeni Rafiq app for Android (package com.deenirafiq.app).</p>
 
   <p>Deeni Rafiq helps you find mosques, see jamaat times confirmed by other worshippers, and get prayer reminders. We collect as little as we can to make that work. We do not sell your data. The app shows a small banner ad on some screens (see Advertising below); a paid plan removes it.</p>
 
   <h2>What we collect and why</h2>
   <div class="card">
     <ul>
-      <li><strong>Phone number</strong>, only if you sign in or confirm a jamaat time. Used to verify that each confirmation comes from a real person, one vote per person. It is never shown to other users.</li>
-      <li><strong>Name and email</strong>, only if you choose to sign in with Google or Apple.</li>
-      <li><strong>Your timing confirmations</strong>: which mosque, which prayer and which time you confirmed or reported. They are stored with your account ID so one person counts once.</li>
-      <li><strong>Location</strong>: used on your phone to show nearby mosques, calculate prayer times and the Qibla direction. Your exact position is not sent to our servers. The app sends only a rough area code (about 5 km) to load the list of mosques for that area. Place searches you type are sent to OpenStreetMap's search service.</li>
-      <li><strong>Notification token</strong>, if you turn on "Tell me when times change" for a mosque. Used only to deliver those alerts.</li>
-      <li><strong>Purchase status</strong> from Google Play or the App Store, if you donate or buy an ad-free plan. We do not receive your payment details.</li>
-      <li><strong>Advertising ID and device information</strong>, collected by Google AdMob to show and measure banner ads (see Advertising below). Not collected while you have an ad-free plan.</li>
+      <li><strong>Google account (name, email, account ID)</strong>, only if you sign in with Google. Needed to confirm timings (one vote per person), to keep your followed mosques on any phone, and for mosque admins. You can use the rest of the app without signing in.</li>
+      <li><strong>Phone number</strong>, only if you ask to become a mosque admin ("I manage this mosque"). It is seen only by you and the app admin who checks the request, never by other users.</li>
+      <li><strong>Mosque admin request</strong>: the name and role you enter and the mosque. Other signed-in users see the name and role so they can confirm they know you.</li>
+      <li><strong>Your timing confirmations</strong>: which mosque, which prayer and which time you confirmed. Stored with your account ID so one person counts once; other users only see the totals.</li>
+      <li><strong>Messages to a mosque admin</strong> ("Notify admin", time-change requests): the message, the prayer and your display name, seen by that mosque's admins.</li>
+      <li><strong>Followed mosques</strong>: when you are signed in they are saved with your account so they come back on another phone. As a guest they stay on your phone.</li>
+      <li><strong>Photos</strong>: mosque admins can upload a cover photo for their mosque. It is public in the app.</li>
+      <li><strong>Location</strong>: used on your phone to show nearby mosques and their distance, calculate prayer times and the Qibla direction. Your exact position never leaves your phone. To find mosques the app sends only the centre of the roughly 1 km square you are in to Google Places, and a rough area code (about 5 km) to our database. Searches you type are sent to Google Places or OpenStreetMap's search service and saved, without your identity, so the next person searching the same thing does not repeat the lookup.</li>
+      <li><strong>Notification token</strong> of your phone, when you are signed in or turn on "Tell me when times change". Used to send you alerts you asked for, and to tell mosque admins about requests for their mosque.</li>
+      <li><strong>Purchase status</strong> from Google Play, if you donate or buy an ad-free plan. We do not receive your payment details.</li>
+      <li><strong>Advertising ID, device information and app interactions</strong>, collected by Google AdMob to show and measure banner ads (see Advertising below). Not collected while you have an ad-free plan.</li>
     </ul>
   </div>
 
   <h2>What stays on your phone</h2>
-  <p>Your settings, followed mosques, the mosque shown on Home, calculation method and prayer reminder schedule are stored only on your device.</p>
+  <p>Your exact location, settings, the mosque shown on Home, calculation method, prayer reminder schedule and (as a guest) your followed mosques are stored only on your device.</p>
 
   <h2>Services we use</h2>
   <ul>
-    <li>Google Firebase (Authentication, Cloud Firestore, Cloud Messaging) to sign you in, store mosque timings and send alerts.</li>
-    <li>Google Play Billing and Apple In-App Purchase for donations and ad-free plans.</li>
+    <li>Google Firebase (Authentication, Cloud Firestore, Cloud Storage, Cloud Functions, Cloud Messaging) to sign you in, store mosque timings and photos, and send alerts.</li>
+    <li>Google Places to find mosques near you and by name.</li>
+    <li>Google Play Billing for donations and ad-free plans.</li>
     <li>Google AdMob for banner ads.</li>
     <li>OpenStreetMap data through Overpass, Nominatim and OpenFreeMap for mosques, place search and map tiles.</li>
     <li>YouTube, when you open a video.</li>
@@ -43,10 +48,13 @@
   <p>These services process data under their own privacy policies.</p>
 
   <h2>Advertising</h2>
-  <p>The free app shows a banner ad from Google AdMob on Home, the mosque list and mosque pages. Azkar, Qibla and videos never show ads. To show and measure ads, AdMob may collect your device's advertising ID, IP address, approximate location derived from it, and how you interact with the ad. Where the law requires it (for example in the EEA and UK) the app asks for your consent first, and you can change that choice later. You can reset or delete your advertising ID, or opt out of personalised ads, in your phone's Google settings. An ad-free plan (monthly or yearly, through Google Play) removes the banner. See <a href="https://policies.google.com/technologies/ads">how Google uses data in ads</a>.</p>
+  <p>The free app shows a banner ad from Google AdMob on Home, the mosque list and mosque pages. Azkar, Qibla and videos never show ads. To show and measure ads, AdMob may collect your device's advertising ID, IP address, approximate location derived from it, and how you interact with the ad. Where the law requires it (for example in the EEA and UK) the app asks for your consent first, and you can change that choice later in <em>Me, Ad privacy choices</em>. You can reset or delete your advertising ID, or opt out of personalised ads, in your phone's Google settings. An ad-free plan (monthly or yearly, through Google Play) removes the banner. See <a href="https://policies.google.com/technologies/ads">how Google uses data in ads</a>.</p>
 
   <h2>Sharing</h2>
-  <p>Confirmed jamaat times are public inside the app, without your name or number. We do not share personal data with anyone else except where the law requires it.</p>
+  <p>Confirmed jamaat times are public inside the app, without your name or number. Your name is shown only where described above (admin requests, messages to a mosque admin). We do not share personal data with anyone else except where the law requires it.</p>
+
+  <h2>Reporting content</h2>
+  <p>To report a wrong or offensive announcement, event, photo or contact detail on a mosque page, tap the menu on that page and choose <em>Report this page</em>, or email us. We review reports and remove content that breaks the rules.</p>
 
   <h2>Security and retention</h2>
   <p>Data is encrypted in transit. Timing votes expire after 45 days. Your account data is kept until you delete your account.</p>
@@ -54,7 +62,7 @@
   <h2>Your choices</h2>
   <ul>
     <li>Turn off location or notifications in your phone's settings at any time.</li>
-    <li>Delete your account in the app: <em>Me, Delete my account</em>. Or see <a href="delete-account.html">how to delete your account and data</a>.</li>
+    <li>Delete your account in the app: <em>Me, Delete my account</em>. This deletes your account and the data linked to it (see <a href="delete-account.html">what is deleted</a>).</li>
   </ul>
 
   <h2>Children</h2>
